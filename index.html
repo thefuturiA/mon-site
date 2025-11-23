@@ -616,83 +616,476 @@
             font-size: 0.9rem;
         }
 
-        /* Responsive */
+        /* Responsive Design - Mobile First Approach */
+        
+        /* Tablet (768px - 1024px) */
         @media (max-width: 1024px) {
+            /* Navigation */
+            .nav-container {
+                padding: 0 30px;
+            }
+
+            .nav-links {
+                gap: 25px;
+            }
+
+            .nav-links a:not(.btn) {
+                font-size: 0.9rem;
+            }
+
+            /* Hero Section */
             .hero-container {
                 grid-template-columns: 1fr;
                 gap: 60px;
                 text-align: center;
+                padding: 0 30px;
             }
 
             .hero-content h1 {
                 font-size: 3.5rem;
+                letter-spacing: -1.5px;
             }
 
             .hero-content p {
                 margin: 0 auto 40px;
+                max-width: 600px;
             }
 
             .hero-buttons {
                 justify-content: center;
+                flex-wrap: wrap;
             }
 
             .hero-stats {
                 justify-content: center;
+                flex-wrap: wrap;
+                gap: 30px;
             }
 
+            .stat {
+                text-align: center;
+            }
+
+            /* Workflow démo en colonne */
             .workflow-demo {
                 flex-direction: column;
-                gap: 20px;
+                gap: 25px;
+                padding: 30px;
             }
 
             .workflow-arrow {
                 transform: rotate(90deg);
+                font-size: 2rem;
             }
 
+            /* Sections */
+            .features, .services, .cta {
+                padding: 80px 30px;
+            }
+
+            .section-title {
+                font-size: 3rem;
+            }
+
+            .section-subtitle {
+                font-size: 1.15rem;
+            }
+
+            /* Features grid */
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 30px;
+            }
+
+            /* Services */
+            .services-showcase {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 25px;
+            }
+
+            /* Footer */
             .footer-content {
                 grid-template-columns: 1fr 1fr;
                 gap: 40px;
             }
+
+            .footer-brand {
+                grid-column: 1 / -1;
+                max-width: 100%;
+                text-align: center;
+            }
+
+            .footer-logo {
+                justify-content: center;
+            }
+
+            .social-links {
+                justify-content: center;
+            }
         }
 
+        /* Mobile Large (481px - 768px) */
         @media (max-width: 768px) {
-            .nav-links {
+            /* Navigation mobile */
+            .nav-container {
+                padding: 0 20px;
+            }
+
+            .nav-links a:not(.btn) {
                 display: none;
+            }
+
+            .nav-links {
+                gap: 0;
+            }
+
+            .logo-text {
+                font-size: 1.5rem;
+            }
+
+            .logo-puzzle {
+                width: 35px;
+                height: 35px;
+            }
+
+            /* Hero mobile */
+            .hero {
+                padding-top: 70px;
+                min-height: auto;
+                padding-bottom: 60px;
+            }
+
+            .hero-container {
+                padding: 0 20px;
+                gap: 40px;
             }
 
             .hero-content h1 {
                 font-size: 2.5rem;
+                letter-spacing: -1px;
+                line-height: 1.15;
             }
 
-            .section-title {
-                font-size: 2.5rem;
+            .hero-content p {
+                font-size: 1.1rem;
+                max-width: 100%;
             }
 
-            .features-grid {
-                grid-template-columns: 1fr;
+            .hero-buttons {
+                flex-direction: column;
+                width: 100%;
+                gap: 15px;
             }
 
-            .services-showcase {
-                grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+            .hero-buttons .btn {
+                width: 100%;
+                padding: 14px 24px;
+                font-size: 1rem;
+            }
+
+            .hero-stats {
+                flex-direction: column;
+                gap: 25px;
+                width: 100%;
+            }
+
+            .stat {
+                width: 100%;
+            }
+
+            .stat-number {
+                font-size: 2.2rem;
+            }
+
+            .stat-label {
+                font-size: 0.9rem;
+            }
+
+            /* Workflow mobile */
+            .workflow-demo {
+                padding: 25px 20px;
                 gap: 20px;
             }
 
-            .footer-content {
-                grid-template-columns: 1fr;
+            .workflow-icon {
+                width: 80px;
+                height: 80px;
             }
 
-            .cta-container h2 {
+            .workflow-icon span {
+                font-size: 2rem;
+            }
+
+            .workflow-label {
+                font-size: 1rem;
+            }
+
+            .workflow-desc {
+                font-size: 0.8rem;
+            }
+
+            /* Sections mobile */
+            .features, .services, .cta {
+                padding: 60px 20px;
+            }
+
+            .section-header {
+                margin-bottom: 50px;
+            }
+
+            .section-tag {
+                font-size: 0.85rem;
+                padding: 6px 16px;
+            }
+
+            .section-title {
+                font-size: 2.2rem;
+                line-height: 1.2;
+            }
+
+            .section-subtitle {
+                font-size: 1rem;
+                padding: 0 10px;
+            }
+
+            /* Features en 1 colonne */
+            .features-grid {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .feature-card {
+                padding: 30px 25px;
+            }
+
+            .feature-icon {
+                width: 60px;
+                height: 60px;
+                font-size: 1.8rem;
+            }
+
+            .feature-title {
+                font-size: 1.3rem;
+            }
+
+            .feature-description {
+                font-size: 0.95rem;
+            }
+
+            /* Services en 3 colonnes */
+            .services-showcase {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 15px;
+            }
+
+            .service-item {
+                padding: 20px 15px;
+            }
+
+            .service-logo {
                 font-size: 2.5rem;
+                margin-bottom: 10px;
+            }
+
+            .service-name {
+                font-size: 0.85rem;
+            }
+
+            /* CTA mobile */
+            .cta-container h2 {
+                font-size: 2.2rem;
+                line-height: 1.2;
+            }
+
+            .cta-container p {
+                font-size: 1.05rem;
+                margin-bottom: 35px;
             }
 
             .cta-buttons {
                 flex-direction: column;
-                align-items: center;
+                width: 100%;
+                gap: 15px;
             }
 
-            .btn {
+            .cta-buttons .btn {
                 width: 100%;
-                max-width: 300px;
+                padding: 14px 24px;
+                font-size: 1rem;
+            }
+
+            /* Footer mobile */
+            footer {
+                padding: 50px 20px 25px;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            .footer-brand {
+                text-align: center;
+            }
+
+            .footer-column h4 {
+                font-size: 1rem;
+                text-align: center;
+                margin-bottom: 15px;
+            }
+
+            .footer-links {
+                text-align: center;
+            }
+
+            .footer-links li {
+                margin-bottom: 10px;
+            }
+
+            .footer-bottom {
+                font-size: 0.85rem;
+                padding: 15px 0;
+            }
+        }
+
+        /* Mobile Small (320px - 480px) */
+        @media (max-width: 480px) {
+            /* Navigation très petit écran */
+            .nav-container {
+                padding: 0 15px;
+            }
+
+            .logo-text {
+                font-size: 1.3rem;
+            }
+
+            .logo-puzzle {
+                width: 30px;
+                height: 30px;
+            }
+
+            .btn-primary {
+                padding: 10px 20px;
+                font-size: 0.85rem;
+            }
+
+            /* Hero très petit */
+            .hero-container {
+                padding: 0 15px;
+            }
+
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .hero-content p {
+                font-size: 1rem;
+            }
+
+            .stat-number {
+                font-size: 1.8rem;
+            }
+
+            .stat-label {
+                font-size: 0.85rem;
+            }
+
+            /* Workflow très compact */
+            .workflow-icon {
+                width: 70px;
+                height: 70px;
+            }
+
+            /* Sections */
+            .features, .services, .cta {
+                padding: 50px 15px;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .section-subtitle {
+                font-size: 0.95rem;
+            }
+
+            /* Feature cards */
+            .feature-card {
+                padding: 25px 20px;
+            }
+
+            .feature-title {
+                font-size: 1.2rem;
+            }
+
+            /* Services en 2 colonnes pour très petit écran */
+            .services-showcase {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+            }
+
+            .service-item {
+                padding: 15px 10px;
+            }
+
+            .service-logo {
+                font-size: 2rem;
+            }
+
+            .service-name {
+                font-size: 0.75rem;
+            }
+
+            /* CTA */
+            .cta-container h2 {
+                font-size: 1.8rem;
+            }
+
+            .cta-container p {
+                font-size: 0.95rem;
+            }
+
+            /* Footer */
+            .footer-description {
+                font-size: 0.9rem;
+            }
+
+            .social-link {
+                width: 36px;
+                height: 36px;
+                font-size: 0.9rem;
+            }
+        }
+
+        /* Paysage mobile (orientation landscape) */
+        @media (max-width: 768px) and (orientation: landscape) {
+            .hero {
+                min-height: auto;
+                padding: 100px 0 60px;
+            }
+
+            .hero-stats {
+                flex-direction: row;
+                justify-content: center;
+            }
+        }
+
+        /* Très grand écran (1440px+) */
+        @media (min-width: 1440px) {
+            .hero-container,
+            .features-container,
+            .services-container,
+            .cta-container,
+            .footer-container {
+                max-width: 1600px;
+            }
+
+            .hero-content h1 {
+                font-size: 5rem;
+            }
+
+            .section-title {
+                font-size: 4rem;
             }
         }
 
